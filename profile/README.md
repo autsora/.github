@@ -27,7 +27,7 @@
 ### Connect your AI assistant
 
 - **Unified MCP Gateway (`https://app.autsora.com/mcp`):** Connect your favorite AI agent (Google Antigravity, Claude / Claude Code, ChatGPT, Grok) once via OAuth 2.0 to manage Workspace projects, issues, sprints, knowledge base, and connected e-commerce stores.
-- **8 Self-Hosted & Cloud E-Commerce Connectors:** Magento 2 / Adobe Commerce, PrestaShop, Shopware 5 & 6, WooCommerce, Akeneo PIM, X-Cart 4, and Shopify.
+- **8 E-Commerce Connectors:** Magento 2 / Adobe Commerce, PrestaShop, Shopware 5 & 6, WooCommerce, Akeneo PIM, X-Cart 4, and Shopify.
 - **Growth & Intelligence:** Core Web Vitals Green Zone, Mobile Navigation CRO, Competitor Price Radar, SEO & GEO AI Audit, and 24/7 Store Health Monitoring.
 - **Enterprise Security by Default:** Strict per-project isolation, read-only default store connectors, automatic customer PII redaction (`[redacted]`), and full request audit trails.
 
