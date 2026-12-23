@@ -1,31 +1,32 @@
 <p align="center">
-  <img src="./logo.png" alt="Autsora" width="84" />
+  <img src="./logo.svg" alt="Autsora" width="84" />
 </p>
 
 <h1 align="center">Autsora</h1>
 
 <p align="center">
-  <strong>Outsmart classic outsourcing. Scale your e-commerce with AI + BelVG squads 5× faster.</strong><br/>
-  Autonomous AI &amp; Smart Outsource for e-Commerce: senior e-commerce engineers and an autonomous AI team, in one workspace.
+  <strong>Stop asking around. Just @Autsora</strong><br/>
+  The AI assistant for eCommerce teams. Manage your products, monitor your store, track competitor prices and organize your team tasks in one workspace.
 </p>
 
 <p align="center">
   <a href="https://autsora.com">Website</a> ·
-  <a href="https://workspace.autsora.com">Workspace</a> ·
+  <a href="https://app.autsora.com">App</a> ·
   <a href="https://github.com/autsora/autsora-antigravity-plugin">Antigravity Plugin</a>
 </p>
 
 ---
 
-### Create your team. Grow your store.
+### Every Store Task. One Workspace.
 
-- **Subscribe in minutes.** Assemble a dedicated team of BelVG senior e-commerce engineers, or bring your in-house team.
-- **A 360° Autonomous AI E-Commerce Team:** Product & Specs, Market & Code Research, Design & Content, Full-Stack Coding, and Video QA.
-- **One platform for the whole team.** People and AI agents plan, build and ship store features, integrations and migrations inside Autsora Workspace.
+- **Works with your favorite AI.** Connect Claude, ChatGPT, Grok, Antigravity or another assistant once and ask it about your store.
+- **Your store, your tools, one connection.** Products, orders and stock from your e-commerce platform, competitor prices, and your team's tasks.
+- **Start free.** Free read-only MCP, Autsora Pro, and Custom & Enterprise plans — 30 days of full access at no cost, no credit card required.
+- **You stay in control.** You control access, customer data stays private, you see every action, and you can disconnect anytime.
 
 ### Connect your AI assistant
 
-- **Unified MCP Gateway (`https://workspace.autsora.com/mcp`):** Connect your favorite AI agent (Google Antigravity, Claude / Claude Code, ChatGPT, Grok) once via OAuth 2.0 to manage Workspace projects, issues, sprints, knowledge base, and connected e-commerce stores.
+- **Unified MCP Gateway (`https://app.autsora.com/mcp`):** Connect your favorite AI agent (Google Antigravity, Claude / Claude Code, ChatGPT, Grok) once via OAuth 2.0 to manage Workspace projects, issues, sprints, knowledge base, and connected e-commerce stores.
 - **8 Self-Hosted & Cloud E-Commerce Connectors:** Magento 2 / Adobe Commerce, PrestaShop, Shopware 5 & 6, WooCommerce, Akeneo PIM, X-Cart 4, and Shopify.
 - **Growth & Intelligence:** Core Web Vitals Green Zone, Mobile Navigation CRO, Competitor Price Radar, SEO & GEO AI Audit, and 24/7 Store Health Monitoring.
 - **Enterprise Security by Default:** Strict per-project isolation, read-only default store connectors, automatic customer PII redaction (`[redacted]`), and full request audit trails.
@@ -35,6 +36,6 @@
 | Ecosystem | Repository | Status |
 | --- | --- | --- |
 | **Google Antigravity** | [autsora/autsora-antigravity-plugin](https://github.com/autsora/autsora-antigravity-plugin) | Ready (`agy plugin install github.com/autsora/autsora-antigravity-plugin`) |
-| **Claude / Claude Code** | `https://workspace.autsora.com/mcp` | Streamable HTTP + OAuth 2.0 |
-| **OpenAI / ChatGPT** | `https://workspace.autsora.com/mcp` | Streamable HTTP + OAuth 2.0 |
-| **xAI Grok** | `https://workspace.autsora.com/mcp` | Custom MCP Connector Ready |
+| **Claude / Claude Code** | `https://app.autsora.com/mcp` | Streamable HTTP + OAuth 2.0 |
+| **OpenAI / ChatGPT** | `https://app.autsora.com/mcp` | Streamable HTTP + OAuth 2.0 |
+| **xAI Grok** | `https://app.autsora.com/mcp` | Custom MCP Connector Ready |
