@@ -5,8 +5,8 @@
 <h1 align="center">Autsora</h1>
 
 <p align="center">
-  <strong>The New Shopify for Self-Hosted E-Commerce in the AI Era.</strong><br/>
-  AI automation, MCP store connectors, Price Radar, and SEO &amp; GEO intelligence — without vendor lock-in.
+  <strong>Outsmart classic outsourcing. Scale your e-commerce with AI + BelVG squads 5× faster.</strong><br/>
+  Autonomous AI &amp; Smart Outsource for e-Commerce: senior e-commerce engineers and an autonomous AI team, in one workspace.
 </p>
 
 <p align="center">
@@ -17,7 +17,13 @@
 
 ---
 
-### What Autsora Delivers for E-Commerce
+### Create your team. Grow your store.
+
+- **Subscribe in minutes.** Assemble a dedicated team of BelVG senior e-commerce engineers, or bring your in-house team.
+- **A 360° Autonomous AI E-Commerce Team:** Product & Specs, Market & Code Research, Design & Content, Full-Stack Coding, and Video QA.
+- **One platform for the whole team.** People and AI agents plan, build and ship store features, integrations and migrations inside Autsora Workspace.
+
+### Connect your AI assistant
 
 - **Unified MCP Gateway (`https://workspace.autsora.com/mcp`):** Connect your favorite AI agent (Google Antigravity, Claude / Claude Code, ChatGPT, Grok) once via OAuth 2.0 to manage Workspace projects, issues, sprints, knowledge base, and connected e-commerce stores.
 - **8 Self-Hosted & Cloud E-Commerce Connectors:** Magento 2 / Adobe Commerce, PrestaShop, Shopware 5 & 6, WooCommerce, Akeneo PIM, X-Cart 4, and Shopify.
